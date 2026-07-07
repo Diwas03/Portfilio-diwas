@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diwas Pradhan — Electronics & Communication Engineer specializing in CubeSat payloads, IoT, embedded systems, and digital fabrication.">
+    <title>Diwas Pradhan · Orbital Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <nav class="nav" id="nav">
+        <a href="#home" class="nav-logo">
+            <span class="logo-orbit"></span>
+            DP
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#achievements">Awards</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-grid">
+                <div class="hero-content reveal">
+                    <p class="hero-eyebrow">
+                        <span class="pulse-dot"></span>
+                        Available for opportunities · Class of 2026
+                    </p>
+                    <h1 class="hero-title">
+                        Diwas<br>
+                        <span class="gradient-text">Pradhan</span>
+                    </h1>
+                    <div class="hero-roles">
+                        <span class="role-prefix">I build</span>
+                        <span class="role-rotator" id="roleRotator">CubeSat Payloads</span>
+                    </div>
+                    <p class="hero-desc">
+                        Electronics & Communication Engineer with hands-on experience in
+                        embedded systems, PCB design, IoT, and digital fabrication —
+                        from satellite payloads to LoRa sensor networks.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-ghost">
+                            <i class="fas fa-paper-plane"></i> Get in Touch
+                        </a>
+                        <a href="assets/Diwas-Pradhan-CV.pdf" download class="btn btn-ghost">
+                            <i class="fas fa-file-pdf"></i> Download CV
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-num" data-count="78.81">0</span>
+                            <span class="stat-label">BE Score %</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="6">0</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num" data-count="5">0</span>
+                            <span class="stat-label">Major Projects</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual reveal" data-delay="200">
+                    <div class="orbit-system">
+                        <div class="orbit orbit-1"><div class="satellite-node"><i class="fas fa-satellite"></i></div></div>
+                        <div class="orbit orbit-2"><div class="satellite-node"><i class="fas fa-microchip"></i></div></div>
+                        <div class="orbit orbit-3"><div class="satellite-node"><i class="fas fa-wifi"></i></div></div>
+                        <div class="orbit-core">
+                            <div class="core-ring"></div>
+                            <span>Electronics and Communication Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-hint" aria-label="Scroll down">
+                <span>Explore</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About -->
+        <section class="section" id="about">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">01 · About</span>
+                    <h2>Engineering from<br><span class="gradient-text">Earth to Orbit</span></h2>
+                </header>
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p>
+                            Motivated <strong>Electronics & Communication Engineering graduate</strong>
+                            from the College of Science and Technology, Bhutan — ranked
+                            <em>1st in BE ECE class of 2026</em> with 78.81%.
+                        </p>
+                        <p>
+                            My journey spans satellite payload development with ChibaTech Japan,
+                            LoRaWAN IoT systems at DHI InnoTech, and years of digital fabrication
+                            at FabLab CST. I thrive at the intersection of hardware, software, and
+                            hands-on prototyping.
+                        </p>
+                        <p>
+                            An ERASMUS+ exchange at Universitat Politècnica de València, Spain
+                            broadened my global engineering perspective. I'm eager to contribute
+                            in dynamic technical environments where curiosity meets impact.
+                        </p>
+                    </div>
+                    <div class="about-cards reveal" data-delay="150">
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Bajo, Wangdue Phodrang, Bhutan</span>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="info-label">Email</span>
+                                <a href="mailto:diwaspradhan2003@gmail.com" class="info-value">diwaspradhan2003@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <span class="info-label">Phone</span>
+                                <a href="tel:+97517300142" class="info-value">+975 17300142</a>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fab fa-linkedin-in"></i>
+                            <div>
+                                <span class="info-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/diwas-pradhan-38a727228/" target="_blank" rel="noopener" class="info-value">diwas-pradhan</a>
+                            </div>
+                        </div>
+                        <div class="info-card highlight-card">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <span class="info-label">Leadership</span>
+                                <span class="info-value">Team Lead, Joint Satellite Project | Student Manager, FabLab CST |Treasurer, NDLD Club</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section section-alt" id="experience">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">02 · Journey</span>
+                    <h2>Experience &<br><span class="gradient-text">Education</span></h2>
+                </header>
+                <div class="timeline">
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-satellite-dish"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 – 2026</span>
+                            <h3>Joint Satellite Project · CST × ChibaTech</h3>
+                            <p class="timeline-org">College of Science and Technology, Bhutan & Chiba Institute of Technology, Japan</p>
+                            <p>Led development of a CubeSat payload for IR Earth imaging, ozone layer monitoring, and Earth's magnetic field sensing.</p>
+                            <div class="timeline-tags">
+                                <span>CubeSat</span><span>Payload Design</span><span>IR Imaging</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-seedling"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Dec 2025 – Feb 2026</span>
+                            <h3>On-the-Job Training · DHI InnoTech, DRIVE</h3>
+                            <p class="timeline-org">DHI InnoTech</p>
+                            <p>Soil sensor project development, LoRaWAN configuration, and LoRa signal strength mapping across deployment zones.</p>
+                            <div class="timeline-tags">
+                                <span>LoRaWAN</span><span>IoT</span><span>Soil Sensors</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-building"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jun – Jul 2025</span>
+                            <h3>Intern · GovTech</h3>
+                            <p class="timeline-org">Government Technology Agency</p>
+                            <p>Payload design for the ChibaTech joint satellite initiative.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-cogs"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jul – Nov 2024</span>
+                            <h3>Student Management Secretary · FabLab CST</h3>
+                            <p>Managed and coordinated the student management team for FabLab activities, workshops, and digital fabrication events.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-tools"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Dec 2022 – Nov 2024</span>
+                            <h3>Intern · FabLab CST</h3>
+                            <p>Multiple internships in digital fabrication — 3D printing, laser cutting, CNC PCB milling, Shopbot CNC, soldering, and digital embroidery.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2021 – 2026</span>
+                            <h3>B.E. Electronics & Communication Engineering</h3>
+                            <p class="timeline-org">College of Science and Technology, Chhukha · 78.81% · Ranked 1st</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-globe-europe"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Feb – Jul 2024</span>
+                            <h3>ERASMUS+ Exchange · UPV, Spain</h3>
+                            <p class="timeline-org">Universitat Politècnica de València</p>
+                            <p>6-month student exchange program expanding international engineering exposure.</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker"><i class="fas fa-school"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Secondary Education</span>
+                            <h3>Bajo Higher Secondary School</h3>
+                            <p>12th Grade: 75% · 10th Grade: 82.8%</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">03 · Portfolio</span>
+                    <h2>Featured<br><span class="gradient-text">Projects</span></h2>
+                </header>
+                <div class="project-grid">
+                    <article class="project-card reveal featured" data-tilt>
+                        <div class="project-icon"><i class="fas fa-satellite"></i></div>
+                        <span class="project-year">2025 – 2026</span>
+                        <h3>Edu-SAT Kit</h3>
+                        <p>Designed and developed an educational satellite kit for final year project — enabling hands-on satellite technology learning for students.</p>
+                        <div class="project-tags">
+                            <span>Education</span><span>Hardware</span><span>Satellite</span>
+                        </div>
+                        <div class="project-glow"></div>
+                    </article>
+                    <article class="project-card reveal" data-tilt data-delay="100">
+                        <div class="project-icon"><i class="fas fa-globe-asia"></i></div>
+                        <span class="project-year">2025 – 2026</span>
+                        <h3>CubeSat Payload · ChibaTech</h3>
+                        <p>Satellite payload capturing IR images of Earth for ozone layer monitoring and Earth's magnetic field analysis.</p>
+                        <div class="project-tags">
+                            <span>CubeSat</span><span>IR Sensor</span><span>Magnetometer</span>
+                        </div>
+                        <div class="project-glow"></div>
+                    </article>
+                    <article class="project-card reveal" data-tilt data-delay="200">
+                        <div class="project-icon"><i class="fas fa-volume-up"></i></div>
+                        <span class="project-year">2025</span>
+                        <h3>Sound-Activated Keychain</h3>
+                        <p>PCB-based sound-activated keychain — designed, routed, and fabricated as part of academic assessment.</p>
+                        <div class="project-tags">
+                            <span>PCB</span><span>Eagle</span><span>Embedded</span>
+                        </div>
+                        <div class="project-glow"></div>
+                    </article>
+                    <article class="project-card reveal" data-tilt>
+                        <div class="project-icon"><i class="fas fa-broadcast-tower"></i></div>
+                        <span class="project-year">2023</span>
+                        <h3>Microstrip Antenna · 2.45 GHz</h3>
+                        <p>Designed and simulated a microstrip antenna at 2.45 GHz using CST Studio Suite for wireless applications.</p>
+                        <div class="project-tags">
+                            <span>RF Design</span><span>CST Studio</span><span>Antenna</span>
+                        </div>
+                        <div class="project-glow"></div>
+                    </article>
+                    <article class="project-card reveal" data-tilt data-delay="100">
+                        <div class="project-icon"><i class="fas fa-flask"></i></div>
+                        <span class="project-year">2025</span>
+                        <h3>Microcontroller Awareness Research</h3>
+                        <p>Research assessing interest and awareness in microcontrollers among students at College of Science and Technology.</p>
+                        <div class="project-tags">
+                            <span>Research</span><span>Survey</span><span>Education</span>
+                        </div>
+                        <div class="project-glow"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">04 · Toolkit</span>
+                    <h2>Technical &<br><span class="gradient-text">Soft Skills</span></h2>
+                </header>
+                <div class="skills-layout">
+                    <div class="skill-group reveal">
+                        <h3><i class="fas fa-microchip"></i> Hardware & Fabrication</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip active">PCB Design · Eagle</span>
+                            <span class="skill-chip">3D Printing</span>
+                            <span class="skill-chip">Laser Cutting</span>
+                            <span class="skill-chip">CNC PCB Milling</span>
+                            <span class="skill-chip">CNC Shopbot</span>
+                            <span class="skill-chip">Soldering</span>
+                            <span class="skill-chip">Digital Embroidery</span>
+                            <span class="skill-chip">Autodesk Fusion 360</span>
+                            <span class="skill-chip">CorelDRAW</span>
+                        </div>
+                    </div>
+                    <div class="skill-group reveal" data-delay="100">
+                        <h3><i class="fas fa-code"></i> Software & Systems</h3>
+                        <div class="skill-chips">
+                            <span class="skill-chip active">Python</span>
+                            <span class="skill-chip active">Arduino</span>
+                            <span class="skill-chip">CST Studio Suite</span>
+                            <span class="skill-chip">IoT · Microcontrollers</span>
+                            <span class="skill-chip">HTML · CSS</span>
+                            <span class="skill-chip">Cisco Packet Tracer</span>
+                            <span class="skill-chip">Machine Learning</span>
+                        </div>
+                    </div>
+                    <div class="skill-group reveal" data-delay="200">
+                        <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                        <div class="skill-bars">
+                            <div class="skill-bar">
+                                <div class="skill-bar-label"><span>Project Management</span><span>92%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-label"><span>Teamwork & Collaboration</span><span>95%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-label"><span>Problem Solving</span><span>90%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-bar-label"><span>Time Management</span><span>88%</span></div>
+                                <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-group reveal" data-delay="300">
+                        <h3><i class="fas fa-language"></i> Languages</h3>
+                        <div class="lang-grid">
+                            <div class="lang-item"><span class="lang-name">English</span><span class="lang-level fluent">Fluent</span></div>
+                            <div class="lang-item"><span class="lang-name">Dzongkha</span><span class="lang-level fluent">Fluent</span></div>
+                            <div class="lang-item"><span class="lang-name">Nepali</span><span class="lang-level fluent">Fluent</span></div>
+                            <div class="lang-item"><span class="lang-name">Hindi</span><span class="lang-level intermediate">Intermediate</span></div>
+                            <div class="lang-item"><span class="lang-name">Japanese</span><span class="lang-level basic">Basic</span></div>
+                            <div class="lang-item"><span class="lang-name">Spanish</span><span class="lang-level basic">Basic</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="section" id="achievements">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">05 · Recognition</span>
+                    <h2>Achievements &<br><span class="gradient-text">Awards</span></h2>
+                </header>
+                <div class="awards-grid">
+                    <div class="award-card reveal gold">
+                        <div class="award-icon"><i class="fas fa-crown"></i></div>
+                        <h3>Ranked 1st</h3>
+                        <p>BE Electronics & Communication Engineering — Class of 2026, CST</p>
+                    </div>
+                    <div class="award-card reveal gold" data-delay="100">
+                        <div class="award-icon"><i class="fas fa-trophy"></i></div>
+                        <h3>1st Place</h3>
+                        <p>Youth Tech-Novation Level-III College Hackathon 2026</p>
+                    </div>
+                    <div class="award-card reveal" data-delay="200">
+                        <div class="award-icon"><i class="fas fa-star"></i></div>
+                        <h3>People's Choice</h3>
+                        <p>Fab23 Conference, Bhutan 2023</p>
+                    </div>
+                    <div class="award-card reveal" data-delay="100">
+                        <div class="award-icon"><i class="fas fa-medal"></i></div>
+                        <h3>1st Runners-up</h3>
+                        <p>Bhutan Space Week Challenge 2023</p>
+                    </div>
+                    <div class="award-card reveal" data-delay="200">
+                        <div class="award-icon"><i class="fas fa-medal"></i></div>
+                        <h3>1st Runners-up</h3>
+                        <p>Zhorig Day Competition, CST 2023</p>
+                    </div>
+                    <div class="award-card reveal" data-delay="300">
+                        <div class="award-icon"><i class="fas fa-medal"></i></div>
+                        <h3>1st Runners-up</h3>
+                        <p>Makeathon — FabLab CST & Incubation Center 2022</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section-contact" id="contact">
+            <div class="container">
+                <div class="contact-wrapper reveal">
+                    <div class="contact-content">
+                        <span class="section-tag">06 · Connect</span>
+                        <h2>Let's Build<br><span class="gradient-text">Something Together</span></h2>
+                        <p>Open to engineering roles, satellite projects, IoT collaborations, and fabrication challenges. Based in Bhutan, experienced globally.</p>
+                        <div class="contact-links">
+                            <a href="mailto:diwaspradhan2003@gmail.com" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                                <span>diwaspradhan2003@gmail.com</span>
+                            </a>
+                            <a href="tel:+97517300142" class="contact-link">
+                                <i class="fas fa-phone"></i>
+                                <span>+975 17300142</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/diwas-pradhan-38a727228/" target="_blank" rel="noopener" class="contact-link">
+                                <i class="fab fa-linkedin-in"></i>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm" onsubmit="return false;">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        <p class="form-note">Opens your email client with a pre-filled message.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Diwas Pradhan · Crafted with precision</p>
+            <p class="footer-tag"><i class="fas fa-satellite"></i> Signal transmitted from Bhutan</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
